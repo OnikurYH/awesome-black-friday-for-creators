@@ -73,6 +73,8 @@ Deals from my partners. The links in this section are affiliate links.
   **40% off the first year of Professional** with code `BLACKFRIDAY40` (Ends Nov 30)
 - <a href="https://www.hitpaw.com/sales-promotion.html"><img src="https://www.google.com/s2/favicons?domain=www.hitpaw.com&sz=64" width="20" height="20" align="absmiddle" alt="HitPaw"></a> [HitPaw](https://www.hitpaw.com/sales-promotion.html) - Apps for video and photo enhancement and format conversion.<br>
   **Up to 60% off** (Ends Dec 7)
+- <a href="https://www.taskade.com/pricing"><img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=64" width="20" height="20" align="absmiddle" alt="Taskade"></a> [Taskade](https://www.taskade.com/pricing) - Workspace to build apps, run agents, and automate tasks for content workflows.<br>
+  **30% off the first invoice on yearly plans** with code `CYBER` (Ends Dec 31; new subscribers only)
 
 ## ![](media/disc-3.svg)Music, Sound Effects, and Stock Assets
 
